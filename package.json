@@ -1,0 +1,16 @@
+{
+  "name": "visit-log-analytics",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Single-command launcher for Project 3: HyperLogLog and Count-Min Sketch",
+  "scripts": {
+    "start": "node scripts/run.mjs -m src.run_all --instant",
+    "web": "node scripts/run.mjs -m src.web",
+    "build-web": "node scripts/run.mjs -m src.build_dashboard",
+    "full": "node scripts/run.mjs -m src.run_all --full",
+    "test": "node scripts/run.mjs -m pytest -v",
+    "demo": "node scripts/run.mjs -m src.demo_hll && node scripts/run.mjs -m src.merge && node scripts/run.mjs -m src.cms_width_plot",
+    "experiments": "node scripts/run.mjs -m src.experiments",
+    "notebook": "node scripts/run.mjs -m jupyter nbconvert --to notebook --execute --inplace notebooks/experiments.ipynb"
+  }
+}

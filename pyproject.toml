@@ -1,0 +1,17 @@
+[project]
+name = "visit-log-analytics"
+version = "0.1.0"
+description = "Synthetic visit log analytics with SQLite, HyperLogLog, Count-Min Sketch, and theory-vs-experiment evaluation"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "pandas",
+    "scipy",
+    "matplotlib",
+    "pytest",
+    "jupyter",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

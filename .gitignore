@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Testing & environments
+.pytest_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+node_modules/
+
+# Generated large datasets and SQLite warehouse (>100 MB GitHub file limit)
+# Regenerate with: python -m src.data_gen && python -m src.db --db data/visits.db --csv data/visits_100000.csv --overwrite --record-exact-counts
+data/*.csv
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
